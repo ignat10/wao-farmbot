@@ -668,7 +668,21 @@ class Castle:
             logger.info("unable to close. restart app.")
             restart_app()
             cls.load()
-        if missing := castle_ui_matcher.get_missing():
+        missing = castle_ui_matcher.get_missing()
+        if len(missing) == 1:
+            match next(iter(missing)):
+                case "avatar":
+                    logger.info("avatar is missing, probably because of cargo cart.")
+                    swipe_center(135, SwipeSpeed.Fast, 1)
+                case "events":
+                    logger.info("Events are missing, probably because of tasks tab.")
+                    back()
+                    sleep(1)
+            reset_screen()
+            cls.close_ad()
+            return
+
+        if missing:
             logger.warning(f"Ad was closed, but UI elements are missing: {missing}. Resetting screen and waiting...")
             reset_screen()
             sleep(3)
