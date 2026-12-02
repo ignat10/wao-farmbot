@@ -555,7 +555,7 @@ class Castle:
         ), f"called log_into_account for {self.name}, but google was not set in {CASTLES_DB_PATH}"
         assert self.avatar is not None, f"called log_into_account for {self.name}, but avatar was not set in {CASTLES_DB_PATH}"
 
-        while not self.avatar_exists():
+        for _ in range(10):
             logger.info(f"logging into {self.name}")
             reset_screen()
             self.close_ad()
@@ -588,6 +588,9 @@ class Castle:
             logger.info("logged in.")
             sleep(7.5)
             self.load()
+            break
+        else:
+            log_raise(f"Failed to log into {self.name}")
 
     @classmethod
     def load(cls) -> None:

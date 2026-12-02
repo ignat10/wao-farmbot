@@ -26,8 +26,9 @@ def main():
             name = get_castle_name_by_avatar(avatar)
             assert name is not None
             logger.info(f"Currently logged into {name}")
-            account = get_castle(name)['account']
-            castle.log_into_account(account)
+            if name != castle.name:
+                account = get_castle(name)['account']
+                castle.log_into_account(account)
 
     except:
         logger.exception("Exception occurred while logging into first castle.")
@@ -48,7 +49,8 @@ def main():
             if castle is None:
                 break
             name_new = castle.name
-            castle.log_into_account(old_account)
+            if name_new != name_old:
+                castle.log_into_account(old_account)
         except:
             logger.exception("Exception occurred in main loop.")
             raise
