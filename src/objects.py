@@ -355,7 +355,6 @@ castle_ui_elements: dict[ScreenObjectName, ScreenObject] = {
         set[ScreenObjectName],
         {
             "events",
-            "lord",
             "lord_info",
             "avatar",
             "pack",
