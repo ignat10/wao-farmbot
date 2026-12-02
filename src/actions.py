@@ -1334,8 +1334,11 @@ class Castle:
                 logger.warning("Found no free marches in Castle._set_out")
                 return True
 
-            if not objects['gather'].tap(4):
+            if not objects['gather'].exists(4):
                 return False
+
+            sleep(2)
+            objects['gather'].force_tap()
 
             if not objects['set_out'].exists(3):
                 # self.is_enough_troops = False # FIXME: it is incorrect for elite mines of locked yet resources.
