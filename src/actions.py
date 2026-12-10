@@ -336,7 +336,7 @@ class Castle:
         if not objects["kingroad_go"].exists(3):
             self.close_ad()
             return self.kingroad_task()
-        task = tasks_matcher.exactly_one()
+        task = tasks_matcher.check()
         logger.info(f"doing {task.name if task is not None else "unknown"} task")
         match task:
             case Task.UPGRADE:
