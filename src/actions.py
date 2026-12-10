@@ -60,7 +60,7 @@ class Castle:
         google: int,
         account: int | None,
         avatar: int | None,
-        last_login: str,
+        is_daily: bool = False,
     ):
 
         value_assert("name", name, str)
@@ -74,7 +74,7 @@ class Castle:
         self._google = google
         self._account = account
         self._avatar = avatar
-        self._last_login = last_login
+        self.is_daily = is_daily
 
         self.no_speed: int = 0
         self.last_gather_at: datetime = datetime.fromtimestamp(0, tz=timezone.utc)
@@ -118,12 +118,6 @@ class Castle:
     def avatar(self, value: int | None):
         update_castle(self.name, "avatar", value)
         self._avatar = value
-
-    @property
-    def last_login_minutes(self) -> int:
-        last_login = datetime.fromisoformat(self._last_login).replace(tzinfo=timezone.utc)
-        minutes = int((datetime.now(timezone.utc) - last_login).total_seconds()) // 60
-        return minutes
 
     @property
     def last_gather_ago(self) -> int:
@@ -1420,7 +1414,7 @@ class Castle:
         self.bind_account()
         _ = self.level
         _ = self.marches
-        if self.last_login_minutes // 60 > 12:
+        if self.is_daily:
             self.claim_mail()
             self.upgrade_lord_skills()
             self.pinata()

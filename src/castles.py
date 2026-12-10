@@ -1,3 +1,4 @@
+from datetime import datetime, timezone
 from sqlite3 import Connection, IntegrityError, Row, connect
 from time import perf_counter
 from typing import Any, Iterator, TYPE_CHECKING
@@ -9,7 +10,7 @@ from src.logger import logger
 if TYPE_CHECKING:
     from src.actions import Castle
 
-DATA_COLUMNS = ("name", "google", "account", "last_login", "avatar")
+DATA_COLUMNS = ("name", "google", "account", "last_login", "last_daily", "avatar")
 
 
 def _connect() -> Connection:
@@ -99,8 +100,8 @@ def remove_all_castles() -> int:
 
 def iter_castles() -> Iterator[Castle]:
     from src.actions import Castle
-    while (name := get_available()) is not None:
-        castle = Castle(**get_castle(name))
+    while (data := get_available()) is not None:
+        castle = Castle(**data)
         started_at = perf_counter()
         yield castle
 
@@ -112,8 +113,8 @@ def iter_castles() -> Iterator[Castle]:
     logger.info("No available castles.")
 
 
-def get_available() -> str | None:
-    """Get a free castle busy. Return None if there is no free castle."""
+def get_available() -> dict[str, Any] | None:
+    """Get a free castle, mark it busy, and return its data for Castle (or None)."""
     with _connect() as connection:
         row = connection.execute("""
             UPDATE castles
@@ -127,10 +128,21 @@ def get_available() -> str | None:
                     last_login ASC
                 LIMIT 1
             )
-            RETURNING name
+            RETURNING name, google, account, avatar, last_daily
             """).fetchone()
+        if row is None:
+            return None
 
-        return row[0] if row is not None else None
+        data = dict(row)
+        last_daily = datetime.fromisoformat(data.pop("last_daily")).replace(tzinfo=timezone.utc)
+        is_daily = (datetime.now(timezone.utc) - last_daily).total_seconds() >= 12 * 60 * 60
+        if is_daily:
+            connection.execute(
+                "UPDATE castles SET last_daily = CURRENT_TIMESTAMP WHERE name = ?",
+                (data["name"],),
+            )
+        data["is_daily"] = is_daily
+        return data
 
 
 def release(name: str) -> None:
