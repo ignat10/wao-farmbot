@@ -408,8 +408,7 @@ class Castle:
             reset_screen()
 
         while objects["map_hand"].tap(1):
-            if objects["arrow"].exists(1):
-                break
+            pass
         logger.info("no more hands")
         reset_screen()
 
