@@ -1,463 +1,4 @@
 {
-  "event_arrow": [
-    null,
-    30
-  ],
-  "zahino": [
-    null,
-    5
-  ],
-  "tasks": [
-    [
-      0,
-      616
-    ],
-    7
-  ],
-  "iron_type": [
-    [
-      361,
-      1032
-    ],
-    1
-  ],
-  "military": [
-    [
-      501,
-      410
-    ],
-    5
-  ],
-  "quest_complete": [
-    [
-      260,
-      365
-    ],
-    6
-  ],
-  "development_skills": [
-    [
-      422,
-      203
-    ],
-    5
-  ],
-  "switch_arrows": [
-    [
-      147,
-      242
-    ],
-    5
-  ],
-  "recruit_task": [
-    "recruitment",
-    6
-  ],
-  "alliance_bonuses": [
-    [
-      93,
-      680
-    ],
-    5
-  ],
-  "forge": [
-    null,
-    5
-  ],
-  "event": [
-    [
-      256,
-      21
-    ],
-    5
-  ],
-  "upgrade_barracks": [
-    [
-      258,
-      1181
-    ],
-    5
-  ],
-  "continue": [
-    [
-      438,
-      1053
-    ],
-    5
-  ],
-  "unlock_land": [
-    [
-      257,
-      784
-    ],
-    5
-  ],
-  "weapon": [
-    [
-      146,
-      361
-    ],
-    5
-  ],
-  "exit_game": [
-    null,
-    5
-  ],
-  "castle_level_11": [
-    [
-      360,
-      352
-    ],
-    1
-  ],
-  "kazuru_farm5": [
-    null,
-    5
-  ],
-  "confirm_use_stamina": [
-    [
-      295,
-      699
-    ],
-    5
-  ],
-  "read_claim_all": [
-    [
-      211,
-      1206
-    ],
-    5
-  ],
-  "need_food": [
-    null,
-    5
-  ],
-  "new_game": [
-    [
-      136,
-      928
-    ],
-    5
-  ],
-  "altar": [
-    [
-      205,
-      189
-    ],
-    15
-  ],
-  "bug_level_2": [
-    [
-      149,
-      948
-    ],
-    9
-  ],
-  "max_items": [
-    [
-      608,
-      685
-    ],
-    5
-  ],
-  "use_all": [
-    [
-      270,
-      933
-    ],
-    5
-  ],
-  "x_new": [
-    null,
-    5
-  ],
-  "cancel": [
-    [
-      48,
-      1070
-    ],
-    5
-  ],
-  "castle_level_4": [
-    null,
-    1
-  ],
-  "lord_skills": [
-    [
-      579,
-      1216
-    ],
-    5
-  ],
-  "loading": [
-    [
-      0,
-      0
-    ],
-    8
-  ],
-  "heroic_evoluation_blue": [
-    null,
-    5
-  ],
-  "heroic_evolution": [
-    [
-      626,
-      1045
-    ],
-    7
-  ],
-  "green_castle": [
-    [
-      106,
-      429
-    ],
-    4
-  ],
-  "avatar": [
-    [
-      52,
-      10
-    ],
-    10
-  ],
-  "quest": [
-    [
-      191,
-      1213
-    ],
-    5
-  ],
-  "fiend_trial": [
-    null,
-    5
-  ],
-  "rebels": [
-    null,
-    7
-  ],
-  "recruit": [
-    null,
-    20
-  ],
-  "second": [
-    [
-      655,
-      882
-    ],
-    10
-  ],
-  "use_all_items": [
-    [
-      597,
-      867
-    ],
-    5
-  ],
-  "avatar_9": [
-    [
-      27,
-      27
-    ],
-    5
-  ],
-  "upgrade_to_max": [
-    [
-      146,
-      759
-    ],
-    5
-  ],
-  "change_name_green": [
-    [
-      282,
-      759
-    ],
-    5
-  ],
-  "suppress": [
-    [
-      299,
-      1203
-    ],
-    5
-  ],
-  "haac": [
-    null,
-    5
-  ],
-  "leadership": [
-    null,
-    10
-  ],
-  "alliance_quest": [
-    [
-      65,
-      896
-    ],
-    5
-  ],
-  "castle_level_9": [
-    [
-      365,
-      361
-    ],
-    1
-  ],
-  "neogeo1": [
-    null,
-    5
-  ],
-  "account": [
-    [
-      70,
-      594
-    ],
-    8
-  ],
-  "kingroad_claim": [
-    "kingroad",
-    8
-  ],
-  "castle_level_12": [
-    [
-      364,
-      362
-    ],
-    5
-  ],
-  "another_growth_quest": [
-    null,
-    19
-  ],
-  "troops_slider": [
-    null,
-    10
-  ],
-  "use_speed": [
-    [
-      274,
-      969
-    ],
-    5
-  ],
-  "march_limit_1": [
-    [
-      420,
-      217
-    ],
-    5
-  ],
-  "free": [
-    [
-      79,
-      1205
-    ],
-    2
-  ],
-  "heal": [
-    [
-      522,
-      1201
-    ],
-    5
-  ],
-  "recall_all": [
-    null,
-    5
-  ],
-  "leo": [
-    null,
-    5
-  ],
-  "get_now": [
-    null,
-    17
-  ],
-  "x": [
-    null,
-    25
-  ],
-  "research_task": [
-    [
-      401,
-      894
-    ],
-    9
-  ],
-  "upgrade_blue": [
-    [
-      487,
-      1200
-    ],
-    9
-  ],
-  "check_beast": [
-    [
-      394,
-      1035
-    ],
-    48
-  ],
-  "card": [
-    null,
-    5
-  ],
-  "withdraw": [
-    "marches",
-    4
-  ],
-  "donate_blue": [
-    [
-      286,
-      799
-    ],
-    5
-  ],
-  "go_research": [
-    null,
-    5
-  ],
-  "try_luck": [
-    [
-      265,
-      1067
-    ],
-    5
-  ],
-  "revive": [
-    null,
-    5
-  ],
-  "one-tap_upgrade": [
-    [
-      425,
-      896
-    ],
-    5
-  ],
-  "backhand": [
-    [
-      34,
-      15
-    ],
-    7
-  ],
-  "!": [
-    null,
-    25
-  ],
-  "claim_growth_quest": [
-    null,
-    12
-  ],
-  "check_details": [
-    [
-      6,
-      1205
-    ],
-    1
-  ],
   "castle_level_15": [
     [
       363,
@@ -465,586 +6,22 @@
     ],
     1
   ],
-  "college_icon": [
-    [
-      343,
-      501
-    ],
-    5
-  ],
-  "speed_up_blue": [
-    [
-      473,
-      1183
-    ],
-    5
-  ],
-  "skip": [
-    [
-      638,
-      250
-    ],
-    5
-  ],
-  "cavalry": [
-    [
-      182,
-      103
-    ],
-    1
-  ],
-  "donate_confirm": [
-    [
-      272,
-      670
-    ],
-    5
-  ],
-  "go_upgrade": [
+  "leo": [
     null,
     5
   ],
-  "challenge": [
+  "monster": [
     null,
     5
   ],
-  "castle_building": [
-    [
-      0,
-      241
-    ],
-    7
-  ],
-  "confirm_bonus": [
-    [
-      284,
-      975
-    ],
-    5
-  ],
-  "claim_healed": [
+  "claim_holy_quest": [
     null,
     5
   ],
-  "recruit_": [
-    null,
-    2
-  ],
-  "avatar_6": [
+  "use": [
     [
-      31,
-      34
-    ],
-    5
-  ],
-  "holy_quest": [
-    null,
-    5
-  ],
-  "lord_skill": [
-    null,
-    5
-  ],
-  "avatar_7": [
-    [
-      26,
-      35
-    ],
-    5
-  ],
-  "avatar_4": [
-    [
-      19,
-      25
-    ],
-    5
-  ],
-  "one-tap_speed_up": [
-    [
-      105,
-      970
-    ],
-    7
-  ],
-  "claim": [
-    [
-      482,
-      314
-    ],
-    58
-  ],
-  "harvest": [
-    [
-      100,
-      681
-    ],
-    5
-  ],
-  "more_marches": [
-    [
-      109,
-      337
-    ],
-    7
-  ],
-  "castle_level_13": [
-    [
-      364,
-      360
-    ],
-    1
-  ],
-  "forge_green": [
-    null,
-    5
-  ],
-  "buy": [
-    [
-      63,
-      515
-    ],
-    5
-  ],
-  "growth_quest": [
-    [
-      189,
-      125
-    ],
-    5
-  ],
-  "fold": [
-    [
-      542,
-      1216
-    ],
-    5
-  ],
-  "claim_holy_water": [
-    null,
-    5
-  ],
-  "bug_level_1": [
-    [
-      487,
-      1095
-    ],
-    5
-  ],
-  "help": [
-    [
-      644,
-      1081
-    ],
-    5
-  ],
-  "mages": [
-    [
-      561,
-      108
-    ],
-    5
-  ],
-  "lord": [
-    [
-      643,
-      869
-    ],
-    1
-  ],
-  "no": [
-    [
-      430,
-      695
-    ],
-    5
-  ],
-  "shell": [
-    null,
-    5
-  ],
-  "pick_avatar": [
-    null,
-    14
-  ],
-  "acc_list": [
-    [
-      300,
-      365
-    ],
-    7
-  ],
-  "pinata": [
-    null,
-    11
-  ],
-  "pause": [
-    [
-      24,
-      25
-    ],
-    5
-  ],
-  "purchase": [
-    [
-      125,
-      688
-    ],
-    5
-  ],
-  "hand": [
-    null,
-    23
-  ],
-  "claim_torch": [
-    [
-      264,
-      1191
-    ],
-    5
-  ],
-  "castle_level_10": [
-    [
-      366,
-      361
-    ],
-    1
-  ],
-  "switch_avatar": [
-    [
-      267,
-      1191
-    ],
-    5
-  ],
-  "map": [
-    [
-      33,
-      1175
-    ],
-    1
-  ],
-  "blue": [
-    null,
-    1
-  ],
-  "dragons_domain": [
-    null,
-    5
-  ],
-  "plus": [
-    [
-      434,
-      1203
-    ],
-    5
-  ],
-  "blue_bonus": [
-    null,
-    10
-  ],
-  "stone_type": [
-    [
-      246,
-      1025
-    ],
-    1
-  ],
-  "go_blue": [
-    null,
-    5
-  ],
-  "castle_level_8": [
-    null,
-    1
-  ],
-  "rising_road": [
-    null,
-    5
-  ],
-  "+": [
-    [
-      335,
-      504
-    ],
-    15
-  ],
-  "switch_level": [
-    [
-      672,
-      784
-    ],
-    5
-  ],
-  "march_limit_3": [
-    [
-      456,
-      218
-    ],
-    1
-  ],
-  "research_blue": [
-    [
-      443,
-      950
-    ],
-    5
-  ],
-  "set_out": [
-    [
-      523,
-      1193
-    ],
-    1
-  ],
-  "neogeo2": [
-    null,
-    5
-  ],
-  "speed_up_march": [
-    "marches",
-    4
-  ],
-  "march_limit_0": [
-    [
-      410,
-      212
-    ],
-    1
-  ],
-  "castle_level_14": [
-    [
-      363,
-      361
-    ],
-    5
-  ],
-  "get_now_research": [
-    null,
-    5
-  ],
-  "avatar_10": [
-    null,
-    5
-  ],
-  "events": [
-    [
-      31,
-      824
-    ],
-    40
-  ],
-  "castle_level_19": [
-    null,
-    1
-  ],
-  "avatar_14": [
-    null,
-    5
-  ],
-  "castle_level_2": [
-    null,
-    5
-  ],
-  "archers": [
-    [
-      369,
-      105
-    ],
-    5
-  ],
-  "blur": [
-    [
-      0,
-      1193
-    ],
-    8
-  ],
-  "conjure": [
-    null,
-    5
-  ],
-  "pinata_task": [
-    [
-      405,
-      857
-    ],
-    5
-  ],
-  "attack": [
-    [
-      199,
-      837
-    ],
-    5
-  ],
-  "use_item": [
-    [
-      289,
-      781
-    ],
-    5
-  ],
-  "login": [
-    [
-      198,
-      671
-    ],
-    1
-  ],
-  "2-16_characters": [
-    [
-      298,
-      626
-    ],
-    5
-  ],
-  "confirm_shell": [
-    null,
-    5
-  ],
-  "no_suppress": [
-    [
-      272,
-      1189
-    ],
-    5
-  ],
-  "build_task": [
-    "construction",
-    10
-  ],
-  "realm": [
-    [
-      107,
-      742
-    ],
-    1
-  ],
-  "change_name": [
-    [
-      497,
-      135
-    ],
-    5
-  ],
-  "bright_challenge": [
-    null,
-    7
-  ],
-  "event_claim": [
-    null,
-    15
-  ],
-  "7-day_march": [
-    null,
-    5
-  ],
-  "lord_avatar": [
-    [
-      33,
-      36
-    ],
-    5
-  ],
-  "castle_level_3": [
-    null,
-    1
-  ],
-  "kingroad_done": [
-    [
-      260,
-      1047
-    ],
-    16
-  ],
-  "recruit_blue": [
-    [
-      481,
-      1186
-    ],
-    5
-  ],
-  "apply": [
-    null,
-    5
-  ],
-  "avatar_12": [
-    null,
-    5
-  ],
-  "back": [
-    [
-      19,
-      12
-    ],
-    5
-  ],
-  "wood_type": [
-    [
-      152,
-      1064
-    ],
-    1
-  ],
-  "depot": [
-    null,
-    5
-  ],
-  "conjure_10_times": [
-    null,
-    5
-  ],
-  "first_castle": [
-    null,
-    5
-  ],
-  "search": [
-    [
-      643,
-      982
-    ],
-    1
-  ],
-  "switch": [
-    [
-      127,
-      835
-    ],
-    1
-  ],
-  "bella": [
-    [
-      213,
-      1053
-    ],
-    5
-  ],
-  "free_upgrade": [
-    [
-      104,
-      1186
-    ],
-    2
-  ],
-  "arrow": [
-    null,
-    5
-  ],
-  "quick_search": [
-    [
-      197,
-      835
-    ],
-    5
-  ],
-  "load_boost": [
-    null,
-    5
-  ],
-  "clothes": [
-    [
-      481,
-      658
+      241,
+      1205
     ],
     5
   ],
@@ -1055,29 +32,69 @@
     ],
     2
   ],
+  "fiend_trial": [
+    null,
+    15
+  ],
+  "castle_level_12": [
+    [
+      364,
+      362
+    ],
+    5
+  ],
+  "free_crystal": [
+    [
+      268,
+      803
+    ],
+    5
+  ],
+  "avatar_6": [
+    [
+      31,
+      34
+    ],
+    5
+  ],
+  "pinata": [
+    null,
+    11
+  ],
+  "development_skills": [
+    [
+      422,
+      203
+    ],
+    5
+  ],
+  "castle_level_4": [
+    null,
+    1
+  ],
+  "draft": [
+    null,
+    13
+  ],
   "hammer_200": [
     null,
     5
   ],
-  "gmail": [
+  "beast_emerge": [
     null,
     5
   ],
-  "expansion": [
-    null,
-    10
-  ],
-  "avatar_5": [
+  "start_upgrading": [
     [
-      30,
-      35
+      135,
+      507
     ],
     5
   ],
-  "monster_plus": [
+  "confirm_green": [
     [
-      467,
-      1205
+      444,
+      691
     ],
     5
   ],
@@ -1088,110 +105,21 @@
     ],
     5
   ],
-  "boots": [
-    [
-      498,
-      961
-    ],
-    5
-  ],
-  "castle": [
-    "accounts",
-    14
-  ],
-  "no_speed": [
-    [
-      466,
-      1182
-    ],
-    5
-  ],
-  "fortify": [
-    [
-      153,
-      855
-    ],
-    5
-  ],
-  "ask_help": [
-    null,
-    25
-  ],
-  "start_upgrading": [
-    [
-      135,
-      507
-    ],
-    5
-  ],
-  "farm,hacen": [
+  "revive": [
     null,
     5
-  ],
-  "continue_game": [
-    [
-      279,
-      967
-    ],
-    4
-  ],
-  "monster": [
-    null,
-    5
-  ],
-  "castle_level_6": [
-    [
-      364,
-      360
-    ],
-    1
-  ],
-  "kazuru_farm6": [
-    [
-      0,
-      0
-    ],
-    2
   ],
   "evolve": [
     null,
     5
   ],
-  "x_news": [
-    [
-      632,
-      157
-    ],
-    20
-  ],
-  "accessory": [
-    [
-      128,
-      961
-    ],
-    5
-  ],
-  "daily_quest_claim": [
+  "map_hand": [
     null,
-    21
+    15
   ],
-  "food_type": [
-    [
-      42,
-      1054
-    ],
-    1
-  ],
-  "claim_daily": [
+  "confirm_shell": [
     null,
     5
-  ],
-  "elite_mines": [
-    [
-      377,
-      109
-    ],
-    2
   ],
   "belt": [
     [
@@ -1207,88 +135,9 @@
     ],
     5
   ],
-  "plow": [
+  "sanctuary": [
     null,
-    5
-  ],
-  "use_blue": [
-    null,
-    8
-  ],
-  "scout": [
-    [
-      137,
-      509
-    ],
-    5
-  ],
-  "green": [
-    null,
-    5
-  ],
-  "battle": [
-    [
-      298,
-      635
-    ],
-    5
-  ],
-  "undo_bind": [
-    [
-      130,
-      481
-    ],
-    5
-  ],
-  "VIChac": [
-    [
-      27,
-      31
-    ],
-    1
-  ],
-  "delete_mail": [
-    [
-      253,
-      781
-    ],
-    5
-  ],
-  "reward": [
-    [
-      264,
-      351
-    ],
-    5
-  ],
-  "confirm_green": [
-    [
-      444,
-      691
-    ],
-    5
-  ],
-  "ruins_wave_3": [
-    [
-      135,
-      507
-    ],
-    5
-  ],
-  "unlock": [
-    null,
-    5
-  ],
-  "camel": [
-    null,
-    5
-  ],
-  "bind": [
-    [
-      124,
-      483
-    ],
-    5
+    15
   ],
   "kingroad_go": [
     [
@@ -1297,191 +146,50 @@
     ],
     40
   ],
-  "previous": [
+  "go_research": [
+    null,
+    5
+  ],
+  "lord_avatar": [
     [
-      55,
-      877
+      33,
+      36
     ],
+    5
+  ],
+  "alliance_quest": [
+    [
+      65,
+      896
+    ],
+    5
+  ],
+  "expansion": [
+    null,
     10
   ],
-  "check": [
-    null,
-    18
-  ],
-  "quit": [
+  "march_limit_2": [
     [
-      277,
-      924
+      420,
+      218
     ],
-    6
+    8
   ],
-  "x_swap": [
+  "upgrade_blue": [
     [
-      642,
-      1149
+      487,
+      1200
     ],
-    5
+    9
   ],
-  "skill_points_0": [
+  "try_luck": [
     [
-      394,
-      130
+      265,
+      1067
     ],
     5
   ],
-  "draft": [
-    null,
-    13
-  ],
-  "select": [
-    [
-      501,
-      433
-    ],
-    5
-  ],
-  "gather_speed_up": [
-    null,
-    5
-  ],
-  "autumn_login": [
-    null,
-    5
-  ],
-  "mail": [
-    [
-      424,
-      1213
-    ],
-    5
-  ],
-  "claim_temple": [
-    null,
-    5
-  ],
-  "confirm_rss": [
-    null,
-    5
-  ],
-  "alliance_donate": [
-    [
-      584,
-      335
-    ],
-    5
-  ],
-  "big_upgrade_blue": [
-    [
-      439,
-      1186
-    ],
-    5
-  ],
-  "x_ldplayer": [
-    [
-      676,
-      77
-    ],
-    5
-  ],
-  "zuchin": [
-    null,
-    5
-  ],
-  "alliance": [
-    [
-      534,
-      1237
-    ],
-    5
-  ],
-  "new": [
-    null,
-    5
-  ],
-  "free_crystal": [
-    [
-      268,
-      803
-    ],
-    5
-  ],
-  "no_help_all": [
-    [
-      271,
-      1183
-    ],
-    5
-  ],
-  "age": [
-    [
-      609,
-      474
-    ],
-    5
-  ],
-  "resources": [
-    [
-      312,
-      265
-    ],
-    5
-  ],
-  "retry_network": [
-    [
-      107,
-      683
-    ],
-    5
-  ],
-  "kingroad": [
-    [
-      34,
-      940
-    ],
-    10
-  ],
-  "sell": [
-    [
-      318,
-      514
-    ],
-    5
-  ],
-  "hospital": [
-    null,
-    18
-  ],
-  "hospital_building": [
-    [
-      296,
-      704
-    ],
-    27
-  ],
-  "castle_level_5": [
-    [
-      357,
-      358
-    ],
-    1
-  ],
-  "pack": [
-    null,
-    5
-  ],
-  "conquer": [
-    [
-      137,
-      509
-    ],
-    5
-  ],
-  "sickle": [
-    null,
-    5
-  ],
-  "claim_all": [
+  "axe": [
     null,
     5
   ],
@@ -1492,59 +200,39 @@
     ],
     5
   ],
-  "saw": [
-    null,
-    10
-  ],
-  "forge_blue": [
+  "age": [
     [
-      276,
-      1214
+      609,
+      474
     ],
     5
   ],
-  "hac": [
+  "forge": [
     null,
     5
   ],
-  "castle_level_7": [
+  "free": [
     [
-      361,
-      360
+      79,
+      1205
+    ],
+    2
+  ],
+  "confirm_bonus": [
+    [
+      284,
+      975
+    ],
+    5
+  ],
+  "lord": [
+    [
+      643,
+      869
     ],
     1
   ],
-  "holy_revival": [
-    null,
-    5
-  ],
-  "mail_reward": [
-    null,
-    5
-  ],
-  "research": [
-    null,
-    16
-  ],
-  "confirm_age": [
-    [
-      281,
-      837
-    ],
-    5
-  ],
-  "applying": [
-    [
-      534,
-      257
-    ],
-    5
-  ],
-  "join": [
-    null,
-    5
-  ],
-  "claim_holy_quest": [
+  "rising_road": [
     null,
     5
   ],
@@ -1552,62 +240,284 @@
     null,
     10
   ],
+  "need_food": [
+    null,
+    5
+  ],
+  "forge_green": [
+    null,
+    5
+  ],
+  "use_blue": [
+    null,
+    8
+  ],
+  "rebels": [
+    null,
+    7
+  ],
+  "legion": [
+    null,
+    10
+  ],
+  "castle_building": [
+    [
+      0,
+      241
+    ],
+    7
+  ],
+  "claim_temple": [
+    null,
+    5
+  ],
+  "tasks": [
+    [
+      0,
+      616
+    ],
+    7
+  ],
+  "green": [
+    null,
+    5
+  ],
+  "castle": [
+    "accounts",
+    14
+  ],
+  "avatar_5": [
+    [
+      30,
+      35
+    ],
+    5
+  ],
+  "quest_complete": [
+    [
+      260,
+      365
+    ],
+    6
+  ],
+  "sell": [
+    [
+      318,
+      514
+    ],
+    5
+  ],
+  "second": [
+    [
+      655,
+      882
+    ],
+    10
+  ],
+  "blur": [
+    [
+      0,
+      1193
+    ],
+    8
+  ],
+  "claim_daily": [
+    null,
+    5
+  ],
+  "select": [
+    [
+      501,
+      433
+    ],
+    5
+  ],
+  "realm": [
+    [
+      107,
+      742
+    ],
+    1
+  ],
+  "delete_mail": [
+    [
+      253,
+      781
+    ],
+    5
+  ],
+  "claim_growth_quest": [
+    null,
+    12
+  ],
+  "bug_level_1": [
+    [
+      487,
+      1095
+    ],
+    5
+  ],
+  "switch_avatar": [
+    [
+      267,
+      1191
+    ],
+    5
+  ],
+  "account": [
+    [
+      70,
+      594
+    ],
+    8
+  ],
+  "no_speed": [
+    [
+      466,
+      1182
+    ],
+    5
+  ],
   "upgrade": [
     null,
     15
-  ],
-  "map_hand": [
-    null,
-    15
-  ],
-  "lord_info": [
-    [
-      641,
-      1233
-    ],
-    5
-  ],
-  "use": [
-    [
-      241,
-      1205
-    ],
-    5
-  ],
-  "claim_daily_quest": [
-    null,
-    20
-  ],
-  "gather": [
-    null,
-    20
-  ],
-  "minus": [
-    [
-      39,
-      1204
-    ],
-    5
-  ],
-  "use_stamina": [
-    [
-      507,
-      487
-    ],
-    5
-  ],
-  "march_limit_2": [
-    [
-      420,
-      218
-    ],
-    8
   ],
   "battle_power": [
     [
       137,
       509
     ],
+    5
+  ],
+  "bella": [
+    [
+      213,
+      1053
+    ],
+    5
+  ],
+  "alliance_bonuses": [
+    [
+      93,
+      680
+    ],
+    5
+  ],
+  "green_castle": [
+    [
+      106,
+      429
+    ],
+    4
+  ],
+  "suppress": [
+    [
+      299,
+      1203
+    ],
+    5
+  ],
+  "go_upgrade": [
+    null,
+    5
+  ],
+  "harvest": [
+    [
+      100,
+      681
+    ],
+    5
+  ],
+  "daily_quest_claim": [
+    null,
+    21
+  ],
+  "saw": [
+    null,
+    10
+  ],
+  "castle_level_13": [
+    [
+      364,
+      360
+    ],
+    1
+  ],
+  "x_ldplayer": [
+    [
+      676,
+      77
+    ],
+    5
+  ],
+  "pack": [
+    null,
+    5
+  ],
+  "castle_level_9": [
+    [
+      365,
+      361
+    ],
+    1
+  ],
+  "castle_level_14": [
+    [
+      363,
+      361
+    ],
+    5
+  ],
+  "bright_challenge": [
+    null,
+    7
+  ],
+  "donate_blue": [
+    [
+      286,
+      799
+    ],
+    5
+  ],
+  "apply": [
+    null,
+    5
+  ],
+  "x_new": [
+    null,
+    5
+  ],
+  "monster_plus": [
+    [
+      467,
+      1205
+    ],
+    5
+  ],
+  "march_limit_3": [
+    [
+      456,
+      218
+    ],
+    1
+  ],
+  "sickle": [
+    null,
+    5
+  ],
+  "claim": [
+    [
+      482,
+      314
+    ],
+    58
+  ],
+  "ask_help": [
+    null,
+    25
+  ],
+  "neogeo2": [
+    null,
     5
   ],
   "ok": [
@@ -1617,39 +527,278 @@
     ],
     5
   ],
-  "confirm_speed_up": [
+  "research_blue": [
     [
-      248,
-      931
+      443,
+      950
     ],
     5
   ],
-  "sanctuary": [
+  "x": [
     null,
-    15
+    25
   ],
-  "google_down": [
+  "claim_holy_water": [
+    null,
+    5
+  ],
+  "switch_arrows": [
     [
-      315,
-      1027
+      147,
+      242
     ],
     5
   ],
-  "speed_up": [
-    null,
-    36
-  ],
-  "confirm": [
+  "continue": [
     [
-      129,
-      691
+      438,
+      1053
     ],
-    3
+    5
+  ],
+  "ruins_wave_3": [
+    [
+      135,
+      507
+    ],
+    5
+  ],
+  "hospital_building": [
+    [
+      296,
+      704
+    ],
+    27
+  ],
+  "elite_mines": [
+    [
+      377,
+      109
+    ],
+    2
+  ],
+  "recruit": [
+    null,
+    20
+  ],
+  "farm,hacen": [
+    null,
+    5
+  ],
+  "check": [
+    null,
+    18
+  ],
+  "gather_speed_up": [
+    null,
+    5
+  ],
+  "gather": [
+    null,
+    20
+  ],
+  "change_name": [
+    [
+      497,
+      135
+    ],
+    5
+  ],
+  "food_type": [
+    [
+      42,
+      1054
+    ],
+    1
   ],
   "hammer_use": [
     [
       127,
       779
+    ],
+    5
+  ],
+  "kazuru_farm6": [
+    [
+      0,
+      0
+    ],
+    2
+  ],
+  "troops_slider": [
+    null,
+    10
+  ],
+  "join": [
+    null,
+    5
+  ],
+  "cavalry": [
+    [
+      182,
+      103
+    ],
+    1
+  ],
+  "use_speed": [
+    [
+      274,
+      969
+    ],
+    5
+  ],
+  "check_details": [
+    [
+      6,
+      1205
+    ],
+    1
+  ],
+  "holy_revival": [
+    null,
+    5
+  ],
+  "conquer": [
+    [
+      137,
+      509
+    ],
+    5
+  ],
+  "back": [
+    [
+      19,
+      12
+    ],
+    5
+  ],
+  "stone_type": [
+    [
+      246,
+      1025
+    ],
+    1
+  ],
+  "archers": [
+    [
+      369,
+      105
+    ],
+    5
+  ],
+  "avatar_9": [
+    [
+      27,
+      27
+    ],
+    5
+  ],
+  "claim_healed": [
+    null,
+    5
+  ],
+  "skip": [
+    [
+      638,
+      250
+    ],
+    5
+  ],
+  "first_castle": [
+    null,
+    5
+  ],
+  "research": [
+    null,
+    16
+  ],
+  "set_out": [
+    [
+      523,
+      1193
+    ],
+    1
+  ],
+  "zahino": [
+    null,
+    5
+  ],
+  "new_monster": [
+    null,
+    5
+  ],
+  "altar": [
+    [
+      205,
+      189
+    ],
+    15
+  ],
+  "avatar_7": [
+    [
+      26,
+      35
+    ],
+    5
+  ],
+  "more_marches": [
+    [
+      109,
+      337
+    ],
+    7
+  ],
+  "card": [
+    null,
+    5
+  ],
+  "scout": [
+    [
+      137,
+      509
+    ],
+    5
+  ],
+  "reward": [
+    [
+      264,
+      351
+    ],
+    5
+  ],
+  "x_swap": [
+    [
+      642,
+      1149
+    ],
+    5
+  ],
+  "mages": [
+    [
+      561,
+      108
+    ],
+    5
+  ],
+  "pick_avatar": [
+    null,
+    14
+  ],
+  "get_now_research": [
+    null,
+    5
+  ],
+  "confirm_age": [
+    [
+      281,
+      837
+    ],
+    5
+  ],
+  "lord_info": [
+    [
+      641,
+      1233
     ],
     5
   ],
@@ -1661,9 +810,731 @@
     null,
     5
   ],
-  "need_stone": [
+  "get_now": [
     null,
     17
+  ],
+  "retry_network": [
+    [
+      107,
+      683
+    ],
+    5
+  ],
+  "claim_daily_quest": [
+    null,
+    20
+  ],
+  "heroic_evoluation_blue": [
+    null,
+    5
+  ],
+  "avatar_4": [
+    [
+      19,
+      25
+    ],
+    5
+  ],
+  "+": [
+    [
+      335,
+      504
+    ],
+    15
+  ],
+  "search": [
+    [
+      643,
+      982
+    ],
+    1
+  ],
+  "castle_level_6": [
+    [
+      364,
+      360
+    ],
+    1
+  ],
+  "haac": [
+    null,
+    5
+  ],
+  "upgrade_to_max": [
+    [
+      146,
+      759
+    ],
+    5
+  ],
+  "free_upgrade": [
+    [
+      104,
+      1186
+    ],
+    2
+  ],
+  "hand": [
+    null,
+    23
+  ],
+  "quick_search": [
+    [
+      197,
+      835
+    ],
+    5
+  ],
+  "castle_level_2": [
+    null,
+    5
+  ],
+  "use_item": [
+    [
+      289,
+      781
+    ],
+    5
+  ],
+  "quest": [
+    [
+      191,
+      1213
+    ],
+    5
+  ],
+  "march_limit_0": [
+    [
+      410,
+      212
+    ],
+    1
+  ],
+  "x_news": [
+    [
+      632,
+      157
+    ],
+    20
+  ],
+  "need_wood": [
+    null,
+    5
+  ],
+  "mail_reward": [
+    null,
+    5
+  ],
+  "another_growth_quest": [
+    null,
+    19
+  ],
+  "one-tap_upgrade": [
+    [
+      425,
+      896
+    ],
+    5
+  ],
+  "avatar": [
+    [
+      52,
+      10
+    ],
+    10
+  ],
+  "growth_quest": [
+    [
+      189,
+      125
+    ],
+    5
+  ],
+  "one-tap_speed_up": [
+    [
+      105,
+      970
+    ],
+    7
+  ],
+  "loading": [
+    [
+      0,
+      0
+    ],
+    8
+  ],
+  "skill_points_0": [
+    [
+      394,
+      130
+    ],
+    5
+  ],
+  "kazuru_farm5": [
+    null,
+    5
+  ],
+  "conjure_10_times": [
+    null,
+    5
+  ],
+  "forge_blue": [
+    [
+      276,
+      1214
+    ],
+    5
+  ],
+  "research_task": [
+    [
+      401,
+      894
+    ],
+    9
+  ],
+  "help": [
+    [
+      644,
+      1081
+    ],
+    5
+  ],
+  "wood_type": [
+    [
+      152,
+      1064
+    ],
+    1
+  ],
+  "big_upgrade_blue": [
+    [
+      439,
+      1186
+    ],
+    5
+  ],
+  "lord_skills": [
+    [
+      579,
+      1216
+    ],
+    5
+  ],
+  "new_game": [
+    [
+      136,
+      928
+    ],
+    5
+  ],
+  "blue": [
+    null,
+    1
+  ],
+  "holy_quest": [
+    null,
+    5
+  ],
+  "switch": [
+    [
+      127,
+      835
+    ],
+    1
+  ],
+  "hac": [
+    null,
+    5
+  ],
+  "mail": [
+    [
+      424,
+      1213
+    ],
+    5
+  ],
+  "clothes": [
+    [
+      481,
+      658
+    ],
+    5
+  ],
+  "depot": [
+    null,
+    5
+  ],
+  "neogeo1": [
+    null,
+    5
+  ],
+  "applying": [
+    [
+      534,
+      257
+    ],
+    5
+  ],
+  "college_icon": [
+    [
+      343,
+      501
+    ],
+    5
+  ],
+  "heal": [
+    [
+      522,
+      1201
+    ],
+    5
+  ],
+  "backhand": [
+    [
+      34,
+      15
+    ],
+    7
+  ],
+  "speed_up_march": [
+    "marches",
+    4
+  ],
+  "accessory": [
+    [
+      128,
+      961
+    ],
+    5
+  ],
+  "event": [
+    [
+      256,
+      21
+    ],
+    5
+  ],
+  "arrow": [
+    null,
+    5
+  ],
+  "speed_up": [
+    null,
+    36
+  ],
+  "plow": [
+    null,
+    5
+  ],
+  "buy": [
+    [
+      63,
+      515
+    ],
+    5
+  ],
+  "change_name_green": [
+    [
+      282,
+      759
+    ],
+    5
+  ],
+  "alliance": [
+    [
+      534,
+      1237
+    ],
+    5
+  ],
+  "load_boost": [
+    null,
+    5
+  ],
+  "recruit_blue": [
+    [
+      481,
+      1186
+    ],
+    5
+  ],
+  "read_claim_all": [
+    [
+      211,
+      1206
+    ],
+    5
+  ],
+  "weapon": [
+    [
+      146,
+      361
+    ],
+    5
+  ],
+  "switch_level": [
+    [
+      672,
+      784
+    ],
+    5
+  ],
+  "heroic_evolution": [
+    [
+      626,
+      1045
+    ],
+    7
+  ],
+  "avatar_12": [
+    null,
+    5
+  ],
+  "VIChac": [
+    [
+      27,
+      31
+    ],
+    1
+  ],
+  "bug_level_0": [
+    null,
+    13
+  ],
+  "camel": [
+    null,
+    5
+  ],
+  "bug_level_2": [
+    [
+      149,
+      948
+    ],
+    9
+  ],
+  "zuchin": [
+    null,
+    5
+  ],
+  "claim_torch": [
+    [
+      264,
+      1191
+    ],
+    5
+  ],
+  "boots": [
+    [
+      498,
+      961
+    ],
+    5
+  ],
+  "new": [
+    null,
+    5
+  ],
+  "lord_skill": [
+    null,
+    5
+  ],
+  "confirm_speed_up": [
+    [
+      248,
+      931
+    ],
+    5
+  ],
+  "bind": [
+    [
+      124,
+      483
+    ],
+    5
+  ],
+  "castle_level_11": [
+    [
+      360,
+      352
+    ],
+    1
+  ],
+  "use_all": [
+    [
+      270,
+      933
+    ],
+    5
+  ],
+  "recruit_": [
+    null,
+    2
+  ],
+  "attack": [
+    [
+      199,
+      837
+    ],
+    5
+  ],
+  "no_help_all": [
+    [
+      271,
+      1183
+    ],
+    5
+  ],
+  "go_blue": [
+    null,
+    5
+  ],
+  "!": [
+    null,
+    25
+  ],
+  "pinata_task": [
+    [
+      405,
+      857
+    ],
+    5
+  ],
+  "max_items": [
+    [
+      608,
+      685
+    ],
+    5
+  ],
+  "recall_all": [
+    null,
+    5
+  ],
+  "conjure": [
+    null,
+    5
+  ],
+  "leadership": [
+    null,
+    10
+  ],
+  "recruit_task": [
+    "recruitment",
+    6
+  ],
+  "avatar_14": [
+    null,
+    5
+  ],
+  "login": [
+    [
+      198,
+      671
+    ],
+    1
+  ],
+  "battle": [
+    [
+      298,
+      635
+    ],
+    5
+  ],
+  "confirm_rss": [
+    null,
+    5
+  ],
+  "event_arrow": [
+    null,
+    30
+  ],
+  "2-16_characters": [
+    [
+      298,
+      626
+    ],
+    5
+  ],
+  "google_down": [
+    [
+      315,
+      1027
+    ],
+    5
+  ],
+  "fold": [
+    [
+      542,
+      1216
+    ],
+    5
+  ],
+  "no_suppress": [
+    [
+      272,
+      1189
+    ],
+    5
+  ],
+  "events": [
+    [
+      31,
+      824
+    ],
+    40
+  ],
+  "military": [
+    [
+      501,
+      410
+    ],
+    5
+  ],
+  "build_task": [
+    "construction",
+    10
+  ],
+  "donate_confirm": [
+    [
+      272,
+      670
+    ],
+    5
+  ],
+  "speed_up_blue": [
+    [
+      473,
+      1183
+    ],
+    5
+  ],
+  "cancel": [
+    [
+      48,
+      1070
+    ],
+    5
+  ],
+  "minus": [
+    [
+      39,
+      1204
+    ],
+    5
+  ],
+  "use_all_items": [
+    [
+      597,
+      867
+    ],
+    5
+  ],
+  "castle_level_8": [
+    null,
+    1
+  ],
+  "kingroad": [
+    [
+      34,
+      940
+    ],
+    10
+  ],
+  "blue_bonus": [
+    null,
+    10
+  ],
+  "acc_list": [
+    [
+      300,
+      365
+    ],
+    7
+  ],
+  "7-day_march": [
+    null,
+    5
+  ],
+  "no": [
+    [
+      430,
+      695
+    ],
+    5
+  ],
+  "autumn_login": [
+    null,
+    5
+  ],
+  "exit_game": [
+    null,
+    5
+  ],
+  "alliance_donate": [
+    [
+      584,
+      335
+    ],
+    5
+  ],
+  "resources": [
+    [
+      312,
+      265
+    ],
+    5
+  ],
+  "castle_level_1": [
+    [
+      348,
+      355
+    ],
+    1
+  ],
+  "march_limit_1": [
+    [
+      420,
+      217
+    ],
+    5
+  ],
+  "castle_level_10": [
+    [
+      366,
+      361
+    ],
+    1
+  ],
+  "unlock": [
+    null,
+    5
+  ],
+  "castle_level_3": [
+    null,
+    1
+  ],
+  "quit": [
+    [
+      277,
+      924
+    ],
+    6
+  ],
+  "pause": [
+    [
+      24,
+      25
+    ],
+    5
+  ],
+  "confirm": [
+    [
+      129,
+      691
+    ],
+    3
   ],
   "go": [
     [
@@ -1672,35 +1543,164 @@
     ],
     1
   ],
-  "beast_emerge": [
-    null,
-    5
+  "kingroad_claim": [
+    "kingroad",
+    8
   ],
-  "axe": [
-    null,
-    5
-  ],
-  "need_wood": [
-    null,
-    5
-  ],
-  "bug_level_0": [
-    null,
-    13
-  ],
-  "new_monster": [
-    null,
-    5
-  ],
-  "legion": [
-    null,
-    10
-  ],
-  "castle_level_1": [
+  "continue_game": [
     [
-      348,
-      355
+      279,
+      967
+    ],
+    4
+  ],
+  "need_stone": [
+    null,
+    17
+  ],
+  "iron_type": [
+    [
+      361,
+      1032
     ],
     1
+  ],
+  "challenge": [
+    null,
+    5
+  ],
+  "previous": [
+    [
+      55,
+      877
+    ],
+    10
+  ],
+  "withdraw": [
+    "marches",
+    4
+  ],
+  "event_claim": [
+    null,
+    15
+  ],
+  "fortify": [
+    [
+      153,
+      855
+    ],
+    5
+  ],
+  "confirm_use_stamina": [
+    [
+      295,
+      699
+    ],
+    5
+  ],
+  "map": [
+    [
+      33,
+      1175
+    ],
+    1
+  ],
+  "castle_level_19": [
+    null,
+    1
+  ],
+  "hospital": [
+    null,
+    18
+  ],
+  "claim_all": [
+    null,
+    5
+  ],
+  "check_beast": [
+    [
+      394,
+      1035
+    ],
+    48
+  ],
+  "kingroad_done": [
+    [
+      260,
+      1047
+    ],
+    16
+  ],
+  "upgrade_barracks": [
+    [
+      258,
+      1181
+    ],
+    5
+  ],
+  "purchase": [
+    [
+      125,
+      688
+    ],
+    5
+  ],
+  "dragons_domain": [
+    null,
+    5
+  ],
+  "avatar_10": [
+    null,
+    5
+  ],
+  "gmail": [
+    null,
+    5
+  ],
+  "shell": [
+    null,
+    5
+  ],
+  "use_stamina": [
+    [
+      507,
+      487
+    ],
+    5
+  ],
+  "castle_level_7": [
+    [
+      361,
+      360
+    ],
+    1
+  ],
+  "undo_bind": [
+    [
+      130,
+      481
+    ],
+    5
+  ],
+  "unlock_land": [
+    [
+      257,
+      784
+    ],
+    5
+  ],
+  "castle_level_5": [
+    [
+      357,
+      358
+    ],
+    1
+  ],
+  "plus": [
+    [
+      434,
+      1203
+    ],
+    5
   ]
 }
