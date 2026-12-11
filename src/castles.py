@@ -107,8 +107,7 @@ def iter_castles() -> Iterator[Castle]:
 
         seconds = int(perf_counter() - started_at)
         minutes, seconds = divmod(seconds, 60)
-        elapsed = f"{minutes}m {seconds}s"
-        logger.info(f"Castle {name} took {elapsed}")
+        logger.info(f"Castle {castle.name} took {minutes}m {seconds}s")
 
     logger.info("No available castles.")
 
