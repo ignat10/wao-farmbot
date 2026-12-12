@@ -1043,7 +1043,7 @@ class Castle:
                 or objects["go_upgrade"].tap()
             ):
                 break
-            sleep(0.5)
+            sleep(1)
 
         return self.speed_up()
 
