@@ -49,6 +49,9 @@ Runtime dependencies are listed in `requirements.txt`: `python-dotenv`, `screen-
 - **Typing & Logging**:
   - Use Python type annotations (`str | None`, `dict[str, Any]`, `Literal`, `TYPE_CHECKING` for circular imports).
   - Use `from src.logger import logger` instead of `print()` in `src/` modules.
+- **Diagnostic screenshots**:
+  - In `src/`, use `screencap(message)` from `src.utils` so screenshots are saved in `logs/` with the active instance name and timestamp. The helper reads the instance name from `src.device`.
+  - `log_raise()` already captures a screenshot; don't add a second capture immediately before calling it.
 
 ## Architecture, Constraints & Pitfalls
 
