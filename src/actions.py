@@ -1121,7 +1121,8 @@ class Castle:
         sleep(2)
         for i in range(barracks * 2):
             self.close_ad()
-            objects["tasks"].force_tap(5)
+            if not self.tasks(): # TODO: add force flag to Castle.tasks
+                log_raise("some log, fix later.")
             sleep(1.5)
             objects["recruit_task"].tap(index=i % barracks)
             sleep(1)
