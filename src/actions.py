@@ -301,7 +301,7 @@ class Castle:
         gmail = self.google
         objects["avatar"].force_tap()
         objects["account"].force_tap(3)
-        if not objects["undo_bind"].exists():
+        if not objects["undo_bind"].exists(2):
             objects["bind"].force_tap(3)
             objects['gmail'].force_exists(20)
             sleep(1)
