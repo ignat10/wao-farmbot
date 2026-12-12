@@ -1289,8 +1289,8 @@ class Castle:
                 objects['monster_plus'].force_tap(10)
             objects["go"].force_tap(10, times=5, interval=0.2)
             sleep(1)
-        if not self.withdraw() and objects["arrow"].exists(2):
-            objects["arrow"].force_tap(times=2, interval=0.2)
+        if not self.withdraw():
+            objects["arrow"].tap(3, times=3, interval=0.5)
         for _ in range(30):
             if objects["quick_search"].tap(1):
                 objects["map_hand"].force_tap(3)
@@ -1308,7 +1308,7 @@ class Castle:
                     self.stamina = False
                 break
 
-            else:
+            elif not objects['arrow'].tap():
                 tap_center()
         self.close_ad()
 
