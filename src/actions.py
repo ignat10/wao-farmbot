@@ -1413,7 +1413,6 @@ class Castle:
         return True
 
     def grow(self):
-        self.bind_account()
         _ = self.level
         _ = self.marches
         if self.is_daily:
