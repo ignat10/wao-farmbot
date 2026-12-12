@@ -1343,7 +1343,9 @@ class Castle:
             if not objects['book'].exists():
                 back()
                 sleep(1)
-                self.to_map()
+            sleep(1)
+            self.to_map()
+            reset_screen()
 
     def get_std_mine(self) -> None:
         """Gets standard mine from the map."""
