@@ -1371,7 +1371,7 @@ class Castle:
 
                 objects['search'].force_tap(10)
 
-        log_raise(f"cannot find standard mine. check screen.png")
+        log_raise("cannot find standard mine")
 
     def get_elite_mine(self) -> bool:
         """Gets elite mine from the map."""
