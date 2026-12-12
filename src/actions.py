@@ -1386,8 +1386,15 @@ class Castle:
                 return self.get_elite_mine()
             log_raise('Not found "elite_mines" object')
 
-        if ( # TODO: add check if in the alliance, so if in elite_mines. join alliance if not
-            not objects["blue"].exists(3)
+        sleep(1)
+        if objects['elite_mines'].exists():
+            back()
+            sleep(1)
+            self.join_alliance()
+            return False
+
+        if (
+            not objects["blue"].exists(2)
             or (mines := objects["blue"].count()) == len(self.elite_mines_got)
         ):
             back()
