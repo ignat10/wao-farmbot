@@ -611,7 +611,7 @@ class Castle:
             objects['cancel'].tap()
             objects['x_ldplayer'].tap()
             objects['retry_network'].tap()
-            if perf_counter() - start > 200:
+            if perf_counter() - start > 60:
                 logger.info("loading timeout. restart app.")
                 restart_app()
                 self.load()
