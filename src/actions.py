@@ -1275,7 +1275,9 @@ class Castle:
 
     def kill_monster(self) -> None:
         if not self.stamina:
+            logger.info("Not enough stamina to kill a monster.")
             return
+        logger.info("killing monster.")
         self.to_map()
         if self.free_marches() == 0:
             self.close_ad()
