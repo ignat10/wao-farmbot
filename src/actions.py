@@ -18,6 +18,7 @@ from screen_objects import (
 from src.castles import update_castle, get_accounts_in_google
 from src.objects import (
     objects,
+    ScreenObjectName,
     avatars,
     bug_levels,
     troops,
@@ -543,47 +544,53 @@ class Castle:
         if account is None:
             self.new_account()
             return
-        assert (
-            self.google is not None
-        ), f"called log_into_account for {self.name}, but google was not set in {CASTLES_DB_PATH}"
         assert self.avatar is not None, f"called log_into_account for {self.name}, but avatar was not set in {CASTLES_DB_PATH}"
+
+        def tap_object(name: ScreenObjectName) -> bool:
+            if objects[name].tap(10):
+                return True
+            logger.warning(f"Not found {name} button while changing account.")
+            return False
 
         for _ in range(10):
             logger.info(f"logging into {self.name}")
             reset_screen()
             self.close_ad()
-            if not objects["avatar"].tap(10):
-                self.to_map()
-                continue
-            if not objects["account"].tap(10):
-                logger.warning("Not found account button in avatar.")
-                continue
-            if not objects["switch"].tap(10):
-                logger.warning("Not found switch button in account.")
-                continue
-            if not (objects["login"].tap(3) and objects["gmail"].exists(10)):
-                continue
-            reset_screen()
-            sleep(1.5)
-            objects["gmail"].force_tap(index=self.google)
-            for _ in range(15):
-                if objects["acc_list"].exists(1):
+            for name in [
+                "avatar",
+                "account",
+                "switch",
+                "login",
+            ]:
+                if not tap_object(name):
                     break
-                elif objects['google_down'].tap(1):
-                    objects['continue'].force_tap(10)
-                    objects['acc_list'].exists(10)
             else:
-                continue
-            is_green = objects["green_castle"].exists() and account > green_regular_position
-            if not objects["castle"].tap(index=account - is_green):
-                log_raise("Google account cooldown.")
-            objects["confirm"].force_tap(20)
-            logger.info("logged in.")
-            sleep(7.5)
-            self.load()
-            break
-        else:
-            log_raise(f"Failed to log into {self.name}")
+                if not objects["gmail"].exists(10):
+                    continue
+
+                reset_screen()
+                sleep(1.5)
+                objects["gmail"].force_tap(index=self.google)
+
+                if not objects["acc_list"].exists(10):
+                    if not tap_object("google_down"):
+                        continue
+                    objects['continue'].force_tap(10)
+                    objects['acc_list'].force_exists(10)
+
+                is_green = objects["green_castle"].exists() and account > green_regular_position
+                if not objects["castle"].tap(index=account - is_green):
+                    screencap("castle-cooldown")
+                    logger.warning("castle not found. probably cooldown.")
+                    continue
+
+                if not tap_object("confirm"):
+                    continue
+
+                logger.info("logged in.")
+                self.load()
+                return
+        log_raise(f"Failed to log into {self.name}")
 
     @classmethod
     def load(cls) -> None:
