@@ -1452,6 +1452,7 @@ class Castle:
 
         if not self.is_enough_troops:
             self.close_ad()
+            self.heal()
             self.recruit(horses=True)
 
         logger.info("don't know what to do in this castle.")
