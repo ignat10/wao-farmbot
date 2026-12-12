@@ -34,7 +34,7 @@ from src.screen import (
     castle_ui_matcher,
 )
 from src.logger import logger
-from src.utils import log_raise, start_game
+from src.utils import log_raise, screencap, start_game
 
 MAX_MINE_LEVEL = 6
 MINE_LEVELS_SEQUENCE = [5, 6, 4, 3, 2, 1]
@@ -1358,10 +1358,13 @@ class Castle:
         """Gets standard mine from the map."""
 
         objects["search"].force_tap()
-        for _ in range(24):
-            level, need_type = next(self.mine_type)
-            logger.info(f"searching mine. lv {level} {need_type.name.lower()}")
-            need_type.value.force_tap(15)
+        for level, need_type in self.mine_type:
+            type_name = need_type.name.lower()
+            logger.info(f"searching mine. lv {level} {type_name}")
+            if not need_type.value.tap(10):
+                logger.warning("The castle is probably being scout or attacked.")
+                screencap(f"mine-{type_name}-level-{level}-not-found")
+                continue
             objects["plus"].tap(times=5)
             objects["minus"].tap(times=MAX_MINE_LEVEL - level)
             objects["go"].tap(times=4, interval=0.1)
