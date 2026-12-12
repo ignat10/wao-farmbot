@@ -864,6 +864,7 @@ class Castle:
                 ((level, mine) for level in MINE_LEVELS_SEQUENCE),
                 self.mine_type,
             )
+            self.no_speed += 1
         return objects['confirm_rss'].tap()
 
     def heal(self) -> None:
