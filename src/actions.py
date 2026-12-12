@@ -1139,8 +1139,8 @@ class Castle:
                 sleep(1.5)
             if horses:
                 objects["cavalry"].tap(1)
-                sleep(1.2)
-                objects["previous"].tap(times=8, interval=0.02)
+                sleep(0.6)
+                objects["previous"].tap(times=8, interval=0.2)
                 sleep(0.3)
                 objects["second"].force_tap(10)
                 if objects['upgrade_barracks'].tap(2):
