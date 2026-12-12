@@ -1429,16 +1429,17 @@ class Castle:
             while self.build():
                 pass
 
-        for i in range(100):
-            logger.info(f"made {i} task. no_speed: {self.no_speed}")
-            if i % 40 == 4:
-                self.research()
-                self.kill_monster()
+        if self.level < 9:
+            for i in range(100):
+                logger.info(f"made {i} task. no_speed: {self.no_speed}")
+                if i % 40 == 4:
+                    self.research()
+                    self.kill_monster()
 
-            self.claim()
-            self.heal()
-            if not self.kingroad_task() or self.no_speed >= 4:
-                break
+                self.claim()
+                self.heal()
+                if not self.kingroad_task() or self.no_speed >= 4:
+                    break
 
         if self.level < 15:
             self.upgrade_castle()
