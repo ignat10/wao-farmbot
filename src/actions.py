@@ -215,19 +215,17 @@ class Castle:
                 restart_app()
                 self.load()
 
-    @classmethod
-    def challenge(cls) -> None:
+    def challenge(self) -> None:
         logger.info("challenging")
         for _ in range(10):
             if objects["pause"].exists() or objects['blue_bonus'].exists():
-                cls.kill_monsters()
+                self.kill_monsters()
                 return
             objects["challenge"].tap(1) or objects["bright_challenge"].tap(1)
             reset_screen()
         log_raise("Not found challenge button while challenging")
 
-    @classmethod
-    def kill_monsters(cls):
+    def kill_monsters(self):
         swipe_center(27, SwipeSpeed.Slow, 1.8)
         sleep(10)
         swipe_center(30, SwipeSpeed.Fast, 1)
@@ -294,7 +292,7 @@ class Castle:
         sleep(1)
         level = castle_levels_matcher.exactly_one()
         logger.info(f"saved {self.name} level {level}")
-        self.close_ad()
+        self.close_ad(close_tasks=False)
         return level
 
     def bind_account(self):
@@ -684,6 +682,7 @@ class Castle:
             restart_app()
             self.load()
 
+    def claim_quest(self):
         if objects["quest"].tap():
             sleep(1.5)
             while objects["daily_quest_claim"].tap(0.4):
