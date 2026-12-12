@@ -134,12 +134,12 @@ class Castle:
         """gets available marches value. From 1 to 4"""
         objects["lord_info"].force_tap(5)
         if not objects["check_details"].tap(5):
-            self.close_ad()
+            self.close_ad(close_tasks=False)
             return self.marches
         sleep(2)
         limit = march_limits_matcher.exactly_one()
         logger.info(f"saved {self.name} 1 + {limit} marches")
-        self.close_ad()
+        self.close_ad(close_tasks=False)
         assert (
             0 <= limit <= 3
         ), f"additional marches value must be in range 0..3, got {limit}"
@@ -246,7 +246,7 @@ class Castle:
             else:
                 swipe_center(randrange(360), SwipeSpeed.Slow, 2)
         restart_app()
-        cls.load()
+        self.load()
 
     def change_name(self) -> None:
         objects["avatar"].force_tap(3)
@@ -519,14 +519,13 @@ class Castle:
         self.close_ad()
         return True
 
-    @classmethod
-    def kingroad_claim(cls):
+    def kingroad_claim(self):
         """claims completed kingroad tasks"""
         objects["kingroad"].tap()
         if objects["kingroad_done"].tap(2):
             logger.info("finished kingroad chapter!")
-            cls.close_ad()
-            cls.kingroad_claim()
+            self.close_ad()
+            self.kingroad_claim()
         else:
             while objects["kingroad_claim"].tap(0.7):
                 logger.info("claimed kingroad task!")
@@ -592,8 +591,7 @@ class Castle:
                 return
         log_raise(f"Failed to log into {self.name}")
 
-    @classmethod
-    def load(cls) -> None:
+    def load(self) -> None:
         start = perf_counter()
         reset_screen()
         logger.info("loading game")
@@ -618,27 +616,37 @@ class Castle:
             if perf_counter() - start > 200:
                 logger.info("loading timeout. restart app.")
                 restart_app()
-                cls.load()
+                self.load()
                 return
             sleep(1.5)
         logger.info("loaded.")
-        cls.close_ad()
+        self.close_ad()
 
-    @classmethod
-    def close_ad(cls) -> None:
+    def close_ad(self, close_tasks: bool=True) -> None:
         """closes ad."""
+        def is_closed() -> bool:
+            missing = castle_ui_matcher.get_missing()
+            if not missing:
+                return True
+            if len(missing) == 1 and (obj := next(iter(missing))) in {"avatar", "events"}:
+                match obj:
+                    case "avatar":
+                        logger.info("avatar is missing, probably because of cargo cart.")
+                        swipe_center(135, SwipeSpeed.Fast, 1)
+                    case "events":
+                        if not close_tasks or self.account is None or self.level < 5:
+                            return True # Events are locked yet
+                        logger.info("Events are missing, probably because of tasks tab.")
+                        back()
+                        sleep(1)
+            return False
+
         for _ in range(4):
-            if objects['map'].exists(1):
+            if is_closed():
                 break
-            if cls.close_bella():
-                logger.info("closed bella. looking for hand.")
-                sleep(1)
-                while objects["hand"].tap(1):
-                    objects["unlock"].tap(0.6)
-                logger.info("end hand.")
             if objects["exit_game"].exists():
                 logger.info("invalid token.")
-                break
+                continue # HACK: continue will go few times, then for's else block will restart app.
             elif objects['age'].tap():
                 sleep(1)
                 objects['confirm_age'].force_tap(10)
@@ -652,13 +660,20 @@ class Castle:
                 objects["claim_daily"].tap()
                 objects["claim_temple"].tap()
                 objects["check_beast"].tap()
-            if objects['map'].exists(1):
+            if is_closed():
                 break
-            for _ in range(3):
-                back()
-                sleep(0.5)
-            sleep(1)
-            if objects['map'].exists(2):
+            if self.close_bella():
+                logger.info("closed bella. looking for hand.")
+                sleep(1)
+                while objects["hand"].tap(1):
+                    objects["unlock"].tap(1)
+                logger.info("end hand.")
+            else:
+                for _ in range(3):
+                    back()
+                    sleep(0.5)
+                sleep(1)
+            if is_closed():
                 break
             elif objects["no"].tap():
                 objects['map'].exists(1)
@@ -667,31 +682,8 @@ class Castle:
         else:
             logger.info("unable to close. restart app.")
             restart_app()
-            cls.load()
-        missing = castle_ui_matcher.get_missing()
-        if len(missing) == 1:
-            match next(iter(missing)):
-                case "avatar":
-                    logger.info("avatar is missing, probably because of cargo cart.")
-                    swipe_center(135, SwipeSpeed.Fast, 1)
-                case "events":
-                    logger.info("Events are missing, probably because of tasks tab.")
-                    back()
-                    sleep(1)
-            reset_screen()
-            cls.close_ad()
-            return
+            self.load()
 
-        if missing:
-            logger.warning(f"Ad was closed, but UI elements are missing: {missing}. Resetting screen and waiting...")
-            reset_screen()
-            sleep(3)
-
-            if still_missing := castle_ui_matcher.get_missing():
-                log_raise(f"UI elements still missing after screen reset: {still_missing}")
-
-    @classmethod
-    def claim_quest(cls):
         if objects["quest"].tap():
             sleep(1.5)
             while objects["daily_quest_claim"].tap(0.4):
@@ -708,35 +700,32 @@ class Castle:
                         back()
                 if not objects["another_growth_quest"].tap(2):
                     break
-            cls.close_ad()
+            self.close_ad()
 
-    @classmethod
-    def claim_mail(cls) -> None:
+    def claim_mail(self) -> None:
         objects["mail"].force_tap()
         if objects["delete_mail"].tap(3):
             objects['confirm_use_stamina'].force_tap(10)
             sleep(2)
         for _ in range(objects["mail_reward"].count()):
-            cls.close_ad()
+            self.close_ad()
             objects['mail'].force_tap()
             objects['mail_reward'].force_tap(10)
             if not objects["claim_torch"].tap(2):
                 objects["read_claim_all"].force_tap(10)
                 objects["confirm_green"].force_tap(10)
-        cls.close_ad()
+        self.close_ad()
 
-    @classmethod
-    def claim(cls) -> None:
+    def claim(self) -> None:
         """claims recruited troop and gift. from city"""
-        cls.close_ad()
+        self.close_ad()
         objects["help"].tap()
         if objects["claim"].tap():
             sleep(1.5)
             back()
             sleep(1.5)
 
-    @classmethod
-    def events(cls) -> None:
+    def events(self) -> None:
         def event():
             if not objects["event"].exists():
                 objects["events"].force_tap(10)
@@ -754,12 +743,12 @@ class Castle:
                 sleep(0.5)
                 back()
                 back()
-                cls.close_ad()
+                self.close_ad()
                 claim_7_march(event_index + 1)
             elif objects["!"].tap(index=event_index):
                 objects["event_claim"].exists(2)
                 claim_7_march(event_index + 1)
-            cls.close_ad()
+            self.close_ad()
 
         def claim_rise():
             event()
@@ -768,7 +757,7 @@ class Castle:
                 while objects["event_arrow"].tap(4):
                     sleep(2)
                     back()
-                cls.close_ad()
+                self.close_ad()
 
         def camel():
             event()
@@ -786,29 +775,28 @@ class Castle:
                             sleep(1)
                             back()
                             sleep(2)
-                cls.close_ad()
+                self.close_ad()
 
         def autumn_login():
             event()
             if objects['autumn_login'].tap():
                 sleep(2)
                 objects['event_claim'].tap_each()
-                cls.close_ad()
+                self.close_ad()
 
         logger.info("claiming events rewards")
         claim_7_march()
         claim_rise()
         camel()
         autumn_login()
-        cls.close_ad()
+        self.close_ad()
 
-    @classmethod
-    def tasks(cls) -> bool:
+    def tasks(self) -> bool:
         for _ in range(3):
             if objects['tasks'].tap() and objects['build_task'].exists(3):
                 return True
             reset_screen()
-            cls.close_ad()
+            self.close_ad()
         logger.info("Unable to open tasks, probably castle level is too low.")
         return False
 
@@ -835,13 +823,12 @@ class Castle:
             sleep(1)
         self.close_ad()
 
-    @classmethod
-    def upgrade_lord_skills(cls) -> None:
+    def upgrade_lord_skills(self) -> None:
         logger.info("upgrading lord skills")
         objects["lord_info"].tap()
         if not objects["lord_skills"].tap(10):
-            cls.close_ad()
-            cls.upgrade_lord_skills()
+            self.close_ad()
+            self.upgrade_lord_skills()
             return
         objects["development_skills"].force_tap(10)
         sleep(0.5)
@@ -852,7 +839,7 @@ class Castle:
                 swipe_center(0, SwipeSpeed.Fast, 0.4)
                 sleep(1.5)
             objects["upgrade_to_max"].force_tap(3)
-        cls.close_ad()
+        self.close_ad()
 
     @staticmethod
     def use_lord_skills() -> None:
@@ -997,8 +984,7 @@ class Castle:
         self.confirm_rss()
         self.close_ad()
 
-    @classmethod
-    def forge(cls) -> None:
+    def forge(self) -> None:
         logger.info("forging")
         if objects["forge"].tap():
             sleep(1)
@@ -1017,7 +1003,7 @@ class Castle:
             if objects["+"].tap(2):
                 objects["select"].force_tap(10)
             objects["forge_blue"].force_tap(10)
-        cls.close_ad()
+        self.close_ad()
 
     def _build_need(self) -> bool:
         """builds required for upgrade buildings. from upgrade menu."""
@@ -1170,11 +1156,10 @@ class Castle:
         back()
         sleep(0.5)
 
-    @classmethod
-    def conjure(cls):
+    def conjure(self):
         if not objects['altar'].tap():
-            cls.to_map()
-            cls.close_ad()
+            self.to_map()
+            self.close_ad()
             objects['altar'].force_tap(10)
         sleep(2)
         objects['conjure'].force_tap(10)
@@ -1186,17 +1171,16 @@ class Castle:
             back()
             reset_screen()
             sleep(1)
-        cls.close_ad()
+        self.close_ad()
 
-    @classmethod
-    def use_pack(cls):
+    def use_pack(self):
         """Uses items from the pack."""
-        cls.close_ad()
+        self.close_ad()
         objects["pack"].force_tap()
         sleep(1.5)
         for i in range(objects["use_blue"].count()):
             if not objects["use_blue"].exists(1):
-                cls.close_ad()
+                self.close_ad()
                 objects["pack"].force_tap()
                 objects["use_blue"].force_exists(5)
             if not objects["use_blue"].tap(index=i):
@@ -1207,17 +1191,16 @@ class Castle:
             else:
                 objects["max_items"].tap()
             objects["use_item"].tap(1)
-        cls.close_ad()
+        self.close_ad()
 
-    @classmethod
-    def join_alliance(cls) -> None:
+    def join_alliance(self) -> None:
         logger.info(f"joining alliance.")
         objects['alliance'].force_tap()
         if objects['alliance_bonuses'].exists(2):
             back()
             objects['apply'].exists(2)
         if not (objects['apply'].exists() or objects['join'].exists() or objects['applying'].exists()):
-            cls.close_ad()
+            self.close_ad()
             return
         for _ in range(10):
             if objects['join'].tap():
@@ -1225,7 +1208,7 @@ class Castle:
             objects["apply"].tap_each()
             swipe_center(0, SwipeSpeed.Fast, 0.5)
             sleep(2)
-        cls.close_ad()
+        self.close_ad()
 
     # TODO: add the remaining reward-claim flows:
     #
@@ -1239,12 +1222,11 @@ class Castle:
     #   - safe resources
     #   - Castle Growth Map
 
-    @classmethod
-    def alliance_rewards(cls) -> None:
+    def alliance_rewards(self) -> None:
         objects['alliance'].force_tap()
         if objects['alliance_quest'].tap(3):
             objects['claim_all'].tap(2)
-            cls.close_ad()
+            self.close_ad()
             objects['alliance'].force_tap()
             sleep(1.5)
         swipe_center(0, SwipeSpeed.Slow, 1)
@@ -1256,10 +1238,9 @@ class Castle:
             objects['confirm_green'].force_tap(10)
             objects['ok'].force_tap(10)
             sleep(2)
-        cls.close_ad()
+        self.close_ad()
 
-    @classmethod
-    def to_map(cls) -> bool:
+    def to_map(self) -> bool:
         """Goes to map from inside city"""
         for _ in range(10):
             if objects['book'].exists(1):
@@ -1268,7 +1249,7 @@ class Castle:
             if objects['loading'].exists(1):
                 objects['book'].exists(10)
             else:
-                cls.close_ad()
+                self.close_ad()
         logger.warning("couldn't get to map.")
         return False
 
